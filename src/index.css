@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f6f7fb;
+  color: #0b1220;
+}
+
+.hero-bg {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(37, 99, 235, 0.08), transparent 60%),
+    radial-gradient(900px 500px at -10% 10%, rgba(37, 99, 235, 0.05), transparent 60%),
+    linear-gradient(180deg, #f8f9fc 0%, #f2f4f9 100%);
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.floaty { animation: floaty 5s ease-in-out infinite; }
+.floaty-delay { animation: floaty 6s ease-in-out infinite; animation-delay: 1.2s; }
+.floaty-delay-2 { animation: floaty 7s ease-in-out infinite; animation-delay: 2s; }
